@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "bigcube-helper",
+  "version": "1.0",
+  "description": "Display equivalent big cube times for 5x5, 6x6 and 7x7",
+  "content_scripts": [
+    {
+      "matches": ["https://cstimer.net/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
